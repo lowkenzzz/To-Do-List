@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "Task": {
+      "title": "Task",
+      "description": "A task item in the user's to-do list",
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "The content of the task"
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the task is finished"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When the task was created"
+        },
+        "userId": {
+          "type": "string",
+          "description": "The UID of the owner"
+        },
+        "dueDate": {
+          "type": "string",
+          "format": "date",
+          "description": "Optional due date for the task"
+        }
+      },
+      "required": ["text", "completed", "createdAt", "userId"]
+    }
+  },
+  "firestore": {
+    "/tasks/{taskId}": {
+      "schema": "Task",
+      "description": "User tasks collection"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "TaskFlow",
+  "description": "A clean, modern, aesthetic task management app with Firebase persistence and Gemini intelligence.",
+  "requestFramePermissions": []
+}
